@@ -1,0 +1,4 @@
+date,type,category,amount,note
+2026-11-01,income,Income,15000.0,Allowance
+2026-11-30,expense,Food,5500.0,Mess
+2026-11-30,expense,Entertainment,300.0,Test
